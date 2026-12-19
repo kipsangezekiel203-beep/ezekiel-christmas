@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#08251b">
+<title>Merry Christmas & Happy New Year 2027 | EZEKIEL Kips</title>
+<style>
+:root{--gold:#ffd76a;--red:#ff5267;--green:#0d6b48;--cream:#fff5d8}
+*{box-sizing:border-box;margin:0;padding:0}
+body{
+ min-height:100vh;padding:24px 14px 40px;color:#fff;font-family:Arial,sans-serif;
+ background:radial-gradient(circle at 15% 10%,#235f45 0,transparent 32%),
+ radial-gradient(circle at 90% 85%,#6b1835 0,transparent 30%),
+ linear-gradient(135deg,#06150f,#092d20 55%,#160c22);
+ display:flex;justify-content:center;align-items:center;overflow-x:hidden
+}
+.snow{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+.snow span{position:absolute;top:-20px;color:#fff;opacity:.75;animation:fall linear infinite}
+.snow span:nth-child(1){left:8%;animation-duration:9s}.snow span:nth-child(2){left:22%;animation-duration:12s;animation-delay:2s}
+.snow span:nth-child(3){left:38%;animation-duration:10s;animation-delay:1s}.snow span:nth-child(4){left:55%;animation-duration:13s}
+.snow span:nth-child(5){left:72%;animation-duration:8s;animation-delay:3s}.snow span:nth-child(6){left:91%;animation-duration:11s;animation-delay:1s}
+@keyframes fall{to{transform:translateY(110vh) rotate(360deg)}}
+.card{
+ position:relative;z-index:1;width:100%;max-width:510px;text-align:center;padding:28px 22px;
+ border:2px solid rgba(255,215,106,.8);border-radius:28px;
+ background:linear-gradient(145deg,rgba(7,36,25,.94),rgba(28,12,32,.94));
+ box-shadow:0 20px 65px #0008,0 0 28px #ffd76a22;overflow:hidden
+}
+.card:before{content:"";position:absolute;inset:8px;border:1px dashed #ffd76a66;border-radius:21px;pointer-events:none}
+.topline{color:var(--gold);font-size:12px;letter-spacing:3px;font-weight:bold}
+.lights{font-size:25px;letter-spacing:5px;margin:12px 0;animation:twinkle 1.5s infinite alternate}
+@keyframes twinkle{to{filter:brightness(1.8);text-shadow:0 0 15px #ffe68a}}
+.tree{font-size:66px;line-height:1.2;filter:drop-shadow(0 0 12px #50e28a);animation:bob 2.2s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-7px) rotate(2deg)}}
+h1{font-size:clamp(29px,8vw,43px);line-height:1.1;margin:12px 0;color:var(--gold);text-shadow:2px 3px 0 #8c3c19,0 0 18px #ffdf77}
+h2{font-size:20px;color:#fff;margin:10px 0}
+.year{color:#ff8a9a}
+.profile{width:142px;height:142px;object-fit:cover;border-radius:50%;border:5px solid var(--gold);margin:16px auto 8px;display:block;box-shadow:0 0 0 6px #ffffff15,0 0 25px #ffd76a66}
+.name{font-size:22px;font-weight:900;color:#fff;margin:8px 0 2px;letter-spacing:1px}
+.tag{font-size:12px;color:#b8e8ca;letter-spacing:2px}
+p{font-size:15px;line-height:1.7;margin:16px 0;color:#f7f2e6}
+button{border:0;border-radius:999px;padding:14px 20px;margin:8px 5px;font-size:14px;font-weight:800;cursor:pointer;transition:.2s;box-shadow:0 5px 0 #0004}
+button:hover{transform:translateY(-2px)}
+.primary{background:linear-gradient(135deg,#ffe17a,#e7a92b);color:#392300}
+.secondary{background:linear-gradient(135deg,#ff7387,#c92d54);color:white}
+#message,#joke{display:none;margin:18px 0 0;padding:16px;border-radius:17px;background:#ffffff12;border:1px solid #ffffff30;animation:pop .35s ease}
+@keyframes pop{from{opacity:0;transform:scale(.92)}to{opacity:1;transform:scale(1)}}
+#message h3{color:var(--gold);margin-bottom:7px}
+#message p,#joke p{margin:7px 0}
+footer{margin-top:22px;color:#d5cba9;font-size:12px;line-height:1.7}
+.footer-heart{color:#ff7085}
+@media(max-width:380px){.card{padding:24px 15px}.profile{width:125px;height:125px}button{width:90%;margin:7px 0}}
+</style>
+</head>
+<body>
+<div class="snow" aria-hidden="true"><span>❄</span><span>✦</span><span>❅</span><span>❄</span><span>✦</span><span>❅</span></div>
+<main class="card">
+ <div class="topline">A LITTLE HOLIDAY MAGIC ✨</div>
+ <div class="lights">🔴 🟡 🟢 🔴 🟡 🟢</div>
+ <div class="tree">🎄</div>
+ <h1>Merry Christmas!</h1>
+ <h2>And a spectacular <span class="year">Happy New Year 2027!</span></h2>
+
+ <img class="profile" src="ezekiel.jpg" alt="Photo of Ezekiel Kips">
+ <div class="name">EZEKIEL KIPS</div>
+ <div class="tag">SENDING YOU GOOD VIBES 🎅</div>
+
+ <p>May your Christmas be full of laughter, peace, good health and blessings. May 2027 bring fresh opportunities, big achievements and reasons to celebrate!</p>
+
+ <button class="primary" onclick="showWish()">🎁 Open your special wish</button>
+ <button class="secondary" onclick="showJoke()">😂 I need a Christmas laugh</button>
+
+ <section id="message">
+  <h3>🎁 A SPECIAL MESSAGE FOR YOU</h3>
+  <p>May your worries become small, your blessings become many, and your dreams find their way into reality. Keep shining and keep believing. God bless you abundantly! ❤️</p>
+  <h2>Cheers to 2027! 🥂</h2>
+ </section>
+
+ <section id="joke">
+  <h3>🤣 CHRISTMAS BREAKING NEWS</h3>
+  <p id="jokeText">Santa checked his list twice and still couldn't find your name under “people who sleep early.” 😂</p>
+  <button class="primary" onclick="nextJoke()">Another one!</button>
+ </section>
+
+ <footer>
+  Made with <span class="footer-heart">❤️</span> and a little Christmas mischief by<br>
+  <strong>EZEKIEL KIPS</strong><br>
+  Christmas 2026 • New Year 2027
+ </footer>
+</main>
+<script>
+function showWish(){
+ const box=document.getElementById('message');
+ box.style.display=box.style.display==='block'?'none':'block';
+}
+const jokes=[
+ 'Santa checked his list twice and still couldn’t find your name under “people who sleep early.” 😂',
+ 'This Christmas, may your data bundles last longer than your resolutions! 📱🤣',
+ 'Dear Santa, I can explain… but first, have you brought the gifts? 🎅😂',
+ 'May your food be plenty and your relatives ask fewer questions! 🍗🤣',
+ 'New Year resolution: spend less. January: mobile money says “insufficient balance.” 😭😂'
+];
+let jokeIndex=0;
+function showJoke(){document.getElementById('joke').style.display='block';}
+function nextJoke(){
+ jokeIndex=(jokeIndex+1)%jokes.length;
+ document.getElementById('jokeText').textContent=jokes[jokeIndex];
+}
+</script>
+</body>
+</html>
